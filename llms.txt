@@ -1,0 +1,9 @@
+# go-smtp
+
+> Package smtp implements the Simple Mail Transfer Protocol as defined in RFC 5321.
+
+## Go API
+
+- [github.com/emersion/go-smtp](/go-smtp/package-root.html): Package smtp implements the Simple Mail Transfer Protocol as defined in RFC 5321.
+- [cmd/smtp-debug-server](/go-smtp/pkg-cmd-smtp-debug-server.html): github.com/emersion/go-smtp/cmd/smtp-debug-server
+- [Go API](/go-smtp/): github.com/emersion/go-smtp
